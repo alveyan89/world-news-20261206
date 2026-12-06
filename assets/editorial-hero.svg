@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320">
+  <rect width="600" height="320" fill="#f6f1e7" />
+
+  <!-- Subtle architectural horizon & editorial rays -->
+  <line x1="20" y1="262" x2="580" y2="262" stroke="#141413" stroke-width="2" />
+  <line x1="20" y1="270" x2="580" y2="270" stroke="#c8beab" stroke-width="1" />
+  <line x1="175" y1="44" x2="300" y2="148" stroke="#d8ceb9" stroke-width="1.2" />
+  <line x1="425" y1="44" x2="300" y2="148" stroke="#d8ceb9" stroke-width="1.2" />
+
+  <!-- Sun / Meridian Disc behind globe -->
+  <circle cx="300" cy="148" r="108" fill="#ede5d5" stroke="#141413" stroke-width="2" />
+  <ellipse cx="300" cy="148" rx="60" ry="108" fill="none" stroke="#1d5768" stroke-width="1.4" />
+  <ellipse cx="300" cy="148" rx="108" ry="42" fill="none" stroke="#1d5768" stroke-width="1.4" />
+  <line x1="192" y1="148" x2="408" y2="148" stroke="#141413" stroke-width="1.4" />
+
+  <!-- Continents / abstract print landmasses -->
+  <path d="M235 92 L272 82 L292 106 L278 134 L245 128 Z" fill="#1d5768" opacity="0.88" />
+  <path d="M314 78 L368 88 L378 126 L342 142 L318 118 Z" fill="#1d5768" opacity="0.88" />
+  <path d="M254 156 L290 162 L286 212 L258 202 Z" fill="#8e671e" opacity="0.85" />
+  <path d="M322 154 L366 164 L358 206 L326 196 Z" fill="#8e671e" opacity="0.85" />
+
+  <!-- Doha Diplomatic Arc & Table -->
+  <path d="M210 218 Q300 174 390 218" fill="none" stroke="#b83324" stroke-width="3.5" />
+  <rect x="262" y="216" width="76" height="14" rx="2" fill="#141413" />
+  <circle cx="250" cy="210" r="8" fill="#b83324" />
+  <circle cx="300" cy="202" r="9" fill="#8e671e" />
+  <circle cx="350" cy="210" r="8" fill="#1d5768" />
+
+  <!-- Left Panel: Post-Quantum Cryptographic Lattice Shield -->
+  <g transform="translate(96, 138)">
+    <polygon points="0,-68 58,-34 58,34 0,68 -58,34 -58,-34" fill="#ede5d5" stroke="#141413" stroke-width="2.2" />
+    <polygon points="0,-46 39,-23 39,23 0,46 -39,23 -39,-23" fill="none" stroke="#1d5768" stroke-width="2" />
+    <polygon points="0,-24 20,-12 20,12 0,24 -20,12 -20,-12" fill="#1d5768" />
+    <circle cx="0" cy="-4" r="5" fill="#f6f1e7" />
+    <rect x="-3" y="0" width="6" height="10" fill="#f6f1e7" />
+    <line x1="-58" y1="-34" x2="58" y2="34" stroke="#8e671e" stroke-width="1.2" opacity="0.6" />
+    <line x1="58" y1="-34" x2="-58" y2="34" stroke="#8e671e" stroke-width="1.2" opacity="0.6" />
+    <circle cx="0" cy="-68" r="4" fill="#b83324" />
+    <circle cx="58" cy="-34" r="4" fill="#b83324" />
+    <circle cx="-58" cy="34" r="4" fill="#b83324" />
+  </g>
+
+  <!-- Right Panel: Copper Mountain Strata + Industrial Gear + OECD Growth Curve -->
+  <g transform="translate(500, 146)">
+    <!-- Industrial Gear Silhouette -->
+    <circle cx="0" cy="-16" r="46" fill="#ede5d5" stroke="#141413" stroke-width="2.2" />
+    <circle cx="0" cy="-16" r="24" fill="#f6f1e7" stroke="#1d5768" stroke-width="2" />
+    <g stroke="#141413" stroke-width="7" stroke-linecap="butt">
+      <line x1="0" y1="-70" x2="0" y2="-56" />
+      <line x1="0" y1="24" x2="0" y2="38" />
+      <line x1="-54" y1="-16" x2="-40" y2="-16" />
+      <line x1="40" y1="-16" x2="54" y2="-16" />
+      <line x1="-38" y1="-54" x2="-28" y2="-44" />
+      <line x1="28" y1="12" x2="38" y2="22" />
+      <line x1="38" y1="-54" x2="28" y2="-44" />
+      <line x1="-28" y1="12" x2="-38" y2="22" />
+    </g>
+    <!-- Rising OECD 3.2% Growth Vector -->
+    <polyline points="-66,70 -26,56 4,62 58,14" fill="none" stroke="#b83324" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="62,10 47,12 57,24" fill="#b83324" />
+  </g>
+
+  <!-- Canyon / Mountain Base Silhouettes -->
+  <path d="M22 262 L64 218 L104 242 L148 206 L192 262 Z" fill="#8e671e" opacity="0.78" />
+  <path d="M406 262 L444 212 L488 238 L536 198 L578 262 Z" fill="#141413" opacity="0.82" />
+
+  <!-- Signal Pulses across frame -->
+  <path d="M160 72 Q225 46 286 72" fill="none" stroke="#b83324" stroke-width="1.6" stroke-dasharray="3 4" />
+  <path d="M314 72 Q378 46 442 72" fill="none" stroke="#1d5768" stroke-width="1.6" stroke-dasharray="3 4" />
+</svg>
