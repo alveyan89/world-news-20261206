@@ -181,17 +181,17 @@ body {
   border: 1px solid var(--rule);
   display: flex;
   flex-direction: column;
-  height: 248px;
+  height: 240px;
 }
 
 .lead-canvas {
   display: block;
   width: 241px;
-  height: 78px;
+  height: 76px;
 }
 
 .lead-body {
-  padding: 6px 8px 6px;
+  padding: 5px 8px 6px;
   display: flex;
   flex-direction: column;
   flex: 1;
@@ -202,7 +202,7 @@ body {
   display: flex;
   align-items: center;
   gap: 5px;
-  font-size: 9px;
+  font-size: 8.8px;
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -230,31 +230,31 @@ body {
 
 .lead-headline {
   font-family: var(--serif);
-  font-size: 15.6px;
+  font-size: 15.4px;
   font-weight: 700;
-  line-height: 1.12;
+  line-height: 1.11;
   color: var(--ink);
-  margin-bottom: 4px;
+  margin-bottom: 3px;
 }
 
 .lead-copy {
-  font-size: 10.5px;
-  line-height: 1.29;
+  font-size: 10.3px;
+  line-height: 1.28;
   color: var(--ink-body);
 }
 
 .why-box {
   border-left: 2.5px solid var(--navy);
   padding-left: 6px;
-  font-size: 9.7px;
-  line-height: 1.24;
+  font-size: 9.6px;
+  line-height: 1.22;
   color: var(--ink-muted);
   margin-bottom: 4px;
 }
 
 .why-box strong {
   color: var(--navy);
-  font-size: 8.8px;
+  font-size: 8.6px;
   letter-spacing: 0.03em;
 }
 
@@ -262,16 +262,16 @@ body {
   display: flex;
   align-items: center;
   gap: 5px;
-  font-size: 8.8px;
+  font-size: 8.7px;
   color: var(--ink-muted);
 }
 
 /* Certainty Tags */
 .tag-sure {
   display: inline-block;
-  padding: 1.5px 4.5px;
+  padding: 1.2px 4px;
   border-radius: 2px;
-  font-size: 7.8px;
+  font-size: 7.5px;
   font-weight: 700;
   letter-spacing: 0.04em;
   color: #FFFFFF;
@@ -284,7 +284,7 @@ body {
 .t-confirmed { background: #1E6B47; }
 .t-reported { background: #A3610E; }
 
-/* Band 5: 8 Horizontal-Split Medium Cards */
+/* Band 5: 8 Full-Width Top-Banner Medium Cards (Restored from v4) */
 .med-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -294,21 +294,22 @@ body {
 .med-card {
   background: var(--paper-card);
   border: 1px solid var(--rule);
-  display: grid;
-  grid-template-columns: 66px 1fr;
-  height: 84px;
+  display: flex;
+  flex-direction: column;
+  height: 105px;
 }
 
 .med-canvas {
   display: block;
-  width: 66px;
-  height: 82px;
+  width: 241px;
+  height: 44px;
 }
 
 .med-body {
-  padding: 4px 6px 4px;
+  padding: 4px 7px 4px;
   display: flex;
   flex-direction: column;
+  flex: 1;
   justify-content: space-between;
 }
 
@@ -316,7 +317,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: 8px;
+  font-size: 8.4px;
   font-weight: 700;
   color: var(--ink-muted);
   text-transform: uppercase;
@@ -325,35 +326,35 @@ body {
 .med-top-left {
   display: flex;
   align-items: center;
-  gap: 3px;
+  gap: 4px;
 }
 
 .med-headline {
   font-family: var(--serif);
-  font-size: 11.4px;
+  font-size: 11.6px;
   font-weight: 700;
   line-height: 1.09;
   color: var(--ink);
 }
 
 .med-copy {
-  font-size: 9px;
-  line-height: 1.2;
+  font-size: 9.2px;
+  line-height: 1.19;
   color: var(--ink-body);
 }
 
 .med-src {
-  font-size: 8px;
+  font-size: 8.2px;
   font-weight: 700;
   color: var(--ink-muted);
 }
 
-/* Band 6: Bottom Split (Map + 22 Clean Digest Rows) */
+/* Band 6: Bottom Split (Map + 20 Sourced Epistemic Digest Rows) */
 .bottom-split {
   display: grid;
   grid-template-columns: 344px 644px;
   gap: 8px;
-  height: 300px;
+  height: 278px;
 }
 
 .map-panel,
@@ -366,7 +367,7 @@ body {
 }
 
 .panel-head {
-  font-size: 10.5px;
+  font-size: 10.4px;
   font-weight: 700;
   color: var(--navy);
   border-bottom: 1.5px solid var(--rule-dark);
@@ -386,13 +387,13 @@ body {
 #where-canvas {
   display: block;
   width: 328px;
-  height: 238px;
+  height: 234px;
 }
 
 .map-foot {
   font-size: 8.4px;
   color: var(--ink-muted);
-  margin-top: 3px;
+  margin-top: 2px;
   display: flex;
   justify-content: space-between;
 }
@@ -411,7 +412,7 @@ body {
 }
 
 .also-item {
-  font-size: 9.6px;
+  font-size: 9.2px;
   line-height: 1.18;
   color: var(--ink-body);
   display: flex;
@@ -434,7 +435,7 @@ body {
 }
 
 .src-inline {
-  font-size: 8.6px;
+  font-size: 8.4px;
   color: var(--ink-muted);
   font-weight: 700;
 }
@@ -445,7 +446,7 @@ body {
   background: #FFF9F8;
   padding: 4px 8px;
   font-size: 9px;
-  line-height: 1.26;
+  line-height: 1.25;
   color: var(--ink-body);
 }
 
@@ -454,7 +455,7 @@ body {
 }
 
 .how-sure {
-  font-size: 8.8px;
+  font-size: 8.7px;
   color: var(--ink-muted);
   display: flex;
   justify-content: space-between;
