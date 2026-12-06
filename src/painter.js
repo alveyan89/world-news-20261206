@@ -1,4 +1,4 @@
-// Deterministic Canvas 2D high-contrast bright editorial art & light-ground world atlas (v8)
+// Deterministic Canvas 2D varied editorial data art & world atlas (v10)
 (function () {
   function drawBadgeOverlay(ctx, text, x, y, bg, fg) {
     ctx.font = 'bold 9px "Liberation Sans", sans-serif';
@@ -64,7 +64,7 @@
     drawBadgeOverlay(ctx, '5 SHIPS · IRGC CLAIM', 6, h - 18, 'rgba(176, 36, 30, 0.95)');
   }
 
-  // [2] Israel Knesset 27-27 Deadline (241x72)
+  // [2] Israel Knesset 27-27 Hemicycle (241x72)
   function drawKnessetScene(c) {
     const ctx = c.getContext('2d'), w = c.width, h = c.height;
     const bg = ctx.createLinearGradient(0, 0, 0, h);
@@ -100,7 +100,7 @@
     drawBadgeOverlay(ctx, 'DEADLINE TONIGHT', 6, h - 18, 'rgba(14, 29, 52, 0.92)');
   }
 
-  // [3] Wall Street 23/5 Trading Launch (241x72)
+  // [3] Wall Street 23/5 Trading Clock + Trend (241x72)
   function drawWallStScene(c) {
     const ctx = c.getContext('2d'), w = c.width, h = c.height;
     const bg = ctx.createLinearGradient(0, 0, w, h);
@@ -173,9 +173,9 @@
     drawBadgeOverlay(ctx, 'BARROW EARLY LEAD', 6, h - 18, 'rgba(28, 102, 74, 0.94)');
   }
 
-  // Bright, Crisp High-Contrast 241x50 Panoramic Medium Card Scenes
+  // Varied Data-Carrying Medium Visuals (241x50)
   function drawMediumScenes() {
-    // [5] Gaza Flooded Tents (bright slate-blue daylight + crisp tents)
+    // [5] Gaza Flooded Tents
     {
       const c = document.getElementById('med-5');
       if (c) {
@@ -194,7 +194,7 @@
         drawBadgeOverlay(ctx, 'STRIKE & TENT FLOODS', 118, h - 18, 'rgba(176, 36, 30, 0.92)');
       }
     }
-    // [6] Azores Sao Miguel Flash Floods (bright coastal blue + red roofs)
+    // [6] Azores Sao Miguel Flash Floods
     {
       const c = document.getElementById('med-6');
       if (c) {
@@ -214,7 +214,7 @@
         drawBadgeOverlay(ctx, 'SAO MIGUEL FLOODS', 6, h - 18, 'rgba(14, 29, 52, 0.90)');
       }
     }
-    // [7] Australia 46C Heat Dome
+    // [7] Australia 46C Heat Dome: Thermometer Metaphor + Sun
     {
       const c = document.getElementById('med-7');
       if (c) {
@@ -223,13 +223,15 @@
         g.addColorStop(0, '#F7D08A'); g.addColorStop(0.6, '#F29F4B'); g.addColorStop(1, '#E05A2B');
         ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
         ctx.fillStyle = '#D93B26';
-        ctx.beginPath(); ctx.arc(46, 22, 14, 0, Math.PI * 2); ctx.fill();
-        ctx.fillStyle = '#8A331C';
-        ctx.beginPath(); ctx.moveTo(0, h); ctx.lineTo(0, 39); ctx.quadraticCurveTo(110, 29, w, 40); ctx.lineTo(w, h); ctx.fill();
+        ctx.beginPath(); ctx.arc(44, 23, 14, 0, Math.PI * 2); ctx.fill();
+        // Horizontal mercury thermometer gauge (carries data!)
+        ctx.fillStyle = '#FFF7EB'; ctx.fillRect(74, 14, 152, 10);
+        ctx.fillStyle = '#B92B27'; ctx.fillRect(74, 14, 134, 10);
+        ctx.beginPath(); ctx.arc(74, 19, 7.5, 0, Math.PI * 2); ctx.fill();
         drawBadgeOverlay(ctx, '46°C INLAND PEAK', 124, h - 18, 'rgba(130, 24, 18, 0.94)');
       }
     }
-    // [8] Northern Cyprus Dual Polls (bright editorial slate-cream)
+    // [8] Northern Cyprus Dual Polls (227,642)
     {
       const c = document.getElementById('med-8');
       if (c) {
@@ -247,7 +249,7 @@
         drawBadgeOverlay(ctx, '227,642 VOTERS · 998 SITES', 100, h - 18, 'rgba(14, 29, 52, 0.92)');
       }
     }
-    // [9] Ladakh Congress ~50/100 Win
+    // [9] Ladakh Congress ~50/100 Win: Stacked Seat Proportional Bar over Peaks
     {
       const c = document.getElementById('med-9');
       if (c) {
@@ -256,13 +258,17 @@
         g.addColorStop(0, '#DCE8F5'); g.addColorStop(1, '#AFC6DE');
         ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
         ctx.fillStyle = '#FFFFFF';
-        ctx.beginPath(); ctx.moveTo(0, h); ctx.lineTo(36, 13); ctx.lineTo(68, 31); ctx.lineTo(106, 10); ctx.lineTo(146, h); ctx.fill();
-        ctx.strokeStyle = '#6A839E'; ctx.lineWidth = 1; ctx.stroke();
-        ctx.fillStyle = '#233A54'; ctx.fillRect(0, 41, w, 9);
-        drawBadgeOverlay(ctx, '~50/100 SEATS · CONGRESS', 96, h - 18, 'rgba(18, 94, 72, 0.94)');
+        ctx.beginPath(); ctx.moveTo(0, h); ctx.lineTo(36, 18); ctx.lineTo(68, 34); ctx.lineTo(106, 15); ctx.lineTo(146, h); ctx.fill();
+        // Proportional stacked seat bar (50/100)
+        ctx.fillStyle = '#157359'; ctx.fillRect(14, 8, 106, 11);
+        ctx.fillStyle = '#6D3A8C'; ctx.fillRect(120, 8, 62, 11);
+        ctx.fillStyle = '#B86B11'; ctx.fillRect(182, 8, 44, 11);
+        ctx.fillStyle = '#FFFFFF'; ctx.font = 'bold 8px "Liberation Sans", sans-serif'; ctx.textAlign = 'left';
+        ctx.fillText('CONG ~50', 18, 14);
+        drawBadgeOverlay(ctx, '~50/100 SEATS · 8 COUNCILS', 92, h - 18, 'rgba(18, 94, 72, 0.94)');
       }
     }
-    // [10] AI Crypto Flaws & Bitcoin (bright mint-paper schematic)
+    // [10] AI Crypto Flaws & Bitcoin
     {
       const c = document.getElementById('med-10');
       if (c) {
@@ -270,14 +276,13 @@
         ctx.fillStyle = '#E6F2EE'; ctx.fillRect(0, 0, w, h);
         ctx.strokeStyle = 'rgba(21, 115, 89, 0.16)'; ctx.lineWidth = 0.8;
         for (let x = 12; x < w; x += 20) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x - 10, h); ctx.stroke(); }
-        ctx.fillStyle = '#E89B2D';
-        ctx.fillRect(24, 21, 20, 17);
+        ctx.fillStyle = '#E89B2D'; ctx.fillRect(24, 21, 20, 17);
         ctx.strokeStyle = '#1D334D'; ctx.lineWidth = 2.2;
         ctx.beginPath(); ctx.arc(34, 21, 7, Math.PI, 0); ctx.stroke();
         drawBadgeOverlay(ctx, 'AI -> NSA PQC', 138, h - 18, 'rgba(18, 94, 72, 0.94)');
       }
     }
-    // [11] China Space Test Shiyan-33 (crisp sky-slate trajectory)
+    // [11] China Space Test Shiyan-33
     {
       const c = document.getElementById('med-11');
       if (c) {
@@ -291,22 +296,28 @@
         drawBadgeOverlay(ctx, 'SHIYAN-33 TEST', 138, h - 18, 'rgba(176, 36, 30, 0.92)');
       }
     }
-    // [12] F1 Hadjar Pole & UK Snooker Final (crisp cream + snooker green)
+    // [12] Verstappen Wins F1: Podium Graphic (P1 VER · P2 PIA · P3 ANT) + Flag
     {
       const c = document.getElementById('med-12');
       if (c) {
         const ctx = c.getContext('2d'), w = c.width, h = c.height;
         const g = ctx.createLinearGradient(0, 0, w, 0);
-        g.addColorStop(0, '#EDF2F7'); g.addColorStop(0.55, '#DCEEE4'); g.addColorStop(1, '#F3EDE2');
+        g.addColorStop(0, '#EDF2F7'); g.addColorStop(1, '#E3EFE7');
         ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+        // Checkered flag left
         for (let r = 0; r < 3; r++) {
           for (let col = 0; col < 5; col++) {
             ctx.fillStyle = (r + col) % 2 === 0 ? '#11151D' : '#FFFFFF';
-            ctx.fillRect(14 + col * 7, 11 + r * 7, 7, 7);
+            ctx.fillRect(12 + col * 6.5, 11 + r * 6.5, 6.5, 6.5);
           }
         }
-        ctx.fillStyle = '#C93B30'; ctx.fillRect(58, 27, 44, 7);
-        drawBadgeOverlay(ctx, 'VERSTAPPEN WINS F1', 108, h - 18, 'rgba(14, 29, 52, 0.92)');
+        // Podium steps centered cleanly left of the badge
+        ctx.fillStyle = '#27539E'; ctx.fillRect(48, 22, 22, 20);
+        ctx.fillStyle = '#B92B27'; ctx.fillRect(72, 12, 24, 30);
+        ctx.fillStyle = '#157359'; ctx.fillRect(98, 26, 22, 16);
+        ctx.fillStyle = '#FFFFFF'; ctx.font = 'bold 7.5px "Liberation Sans", sans-serif'; ctx.textAlign = 'center';
+        ctx.fillText('PIA', 59, 34); ctx.fillText('VER', 84, 24); ctx.fillText('ANT', 109, 36);
+        drawBadgeOverlay(ctx, 'VERSTAPPEN WINS F1', 124, h - 18, 'rgba(14, 29, 52, 0.92)');
       }
     }
   }
@@ -366,20 +377,20 @@
     }
 
     const worldPins = [
-      { n: '3', lon: -73.5, lat: 42.0, col: '#1D755C' },  // NYC Wall St
-      { n: '4', lon: -16.6, lat: 13.4, col: '#BA7714' },  // Gambia
-      { n: '6', lon: -25.6, lat: 37.8, col: '#27539E' },  // Azores
-      { n: '7', lon: 139.0, lat: -26.0, col: '#B92B27' }, // Australia
-      { n: '9', lon: 77.6, lat: 34.1, col: '#6D3A8C' },   // Ladakh
-      { n: '10', lon: -122.4, lat: 37.8, col: '#1D755C' },// SF AI/Crypto
-      { n: '11', lon: 116.4, lat: 39.9, col: '#6D3A8C' }, // China Space
-      { n: '15', lon: 6.5, lat: 9.0, col: '#BA7714' },    // Nigeria Plateau
-      { n: '16', lon: 29.0, lat: 12.5, col: '#BA7714' },  // Sudan Nyala
-      { n: '17', lon: 103.8, lat: 1.3, col: '#6D3A8C' },  // Singapore
-      { n: '20', lon: 21.8, lat: 61.5, col: '#27539E' },  // Finland Pori
-      { n: '24', lon: -85.0, lat: 32.0, col: '#1F788C' }, // Georgia SEC
-      { n: '26', lon: -0.4, lat: 39.5, col: '#27539E' },  // Valencia Marathon
-      { n: '28', lon: 78.9, lat: 21.0, col: '#6D3A8C' }   // India 132nd Amendment
+      { n: '3', lon: -73.5, lat: 42.0, col: '#1D755C' },
+      { n: '4', lon: -16.6, lat: 13.4, col: '#BA7714' },
+      { n: '6', lon: -25.6, lat: 37.8, col: '#27539E' },
+      { n: '7', lon: 139.0, lat: -26.0, col: '#B92B27' },
+      { n: '9', lon: 77.6, lat: 34.1, col: '#6D3A8C' },
+      { n: '10', lon: -122.4, lat: 37.8, col: '#1D755C' },
+      { n: '11', lon: 116.4, lat: 39.9, col: '#6D3A8C' },
+      { n: '15', lon: 6.5, lat: 9.0, col: '#BA7714' },
+      { n: '16', lon: 29.0, lat: 12.5, col: '#BA7714' },
+      { n: '17', lon: 103.8, lat: 1.3, col: '#6D3A8C' },
+      { n: '20', lon: 21.8, lat: 61.5, col: '#27539E' },
+      { n: '24', lon: -85.0, lat: 32.0, col: '#1F788C' },
+      { n: '26', lon: -0.4, lat: 39.5, col: '#27539E' },
+      { n: '28', lon: 78.9, lat: 21.0, col: '#6D3A8C' }
     ];
 
     for (let i = 0; i < worldPins.length; i++) {
@@ -407,16 +418,16 @@
     ctx.fillText('MED.', ix + 6, iy + 40);
     ctx.fillText('GULF', ix + 104, iy + 63);
 
-    drawPin(ix + 22, iy + 23, '8', '#27539E', 6.0);  // N. Cyprus
-    drawPin(ix + 46, iy + 32, '14', '#B92B27', 6.0); // Beirut
-    drawPin(ix + 36, iy + 50, '5', '#B92B27', 6.0);  // Gaza
-    drawPin(ix + 56, iy + 48, '2', '#B92B27', 6.0);  // Israel
-    drawPin(ix + 94, iy + 54, '13', '#B92B27', 6.0); // Doha
-    drawPin(ix + 124, iy + 52, '1', '#B92B27', 6.0); // Hormuz
-    drawPin(ix + 116, iy + 74, '12', '#B92B27', 6.0);// Abu Dhabi
+    drawPin(ix + 22, iy + 23, '8', '#27539E', 6.0);
+    drawPin(ix + 46, iy + 32, '14', '#B92B27', 6.0);
+    drawPin(ix + 36, iy + 50, '5', '#B92B27', 6.0);
+    drawPin(ix + 56, iy + 48, '2', '#B92B27', 6.0);
+    drawPin(ix + 94, iy + 54, '13', '#B92B27', 6.0);
+    drawPin(ix + 124, iy + 52, '1', '#B92B27', 6.0);
+    drawPin(ix + 116, iy + 74, '12', '#B92B27', 6.0);
   }
 
-  window.renderBroadsheetV8 = function () {
+  window.renderBroadsheetV10 = function () {
     const s1 = document.getElementById('lead-1'); if (s1) drawHormuzScene(s1);
     const s2 = document.getElementById('lead-2'); if (s2) drawKnessetScene(s2);
     const s3 = document.getElementById('lead-3'); if (s3) drawWallStScene(s3);
@@ -426,8 +437,8 @@
   };
 
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', window.renderBroadsheetV8);
+    document.addEventListener('DOMContentLoaded', window.renderBroadsheetV10);
   } else {
-    window.renderBroadsheetV8();
+    window.renderBroadsheetV10();
   }
 })();
