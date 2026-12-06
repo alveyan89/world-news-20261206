@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261206/alveyan89/world-news-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 [![reward](https://make.fun/badge/news-image-20261206/alveyan89/world-news-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
-Date-checked global editorial broadsheet summarizing Sunday, 6 December 2026 (`13:45 UTC` edition, `1024x1024` PNG): 32 dated stories across six continents including live Ladakh council results, early Gambia returns, F1 Abu Dhabi & UK Snooker finals, taller `241x52` Canvas 2D scenes, per-item epistemic badges, world map with Levant & Gulf inset, and an explicit `DATE CHECK` exclusion strip.
+Date-checked global editorial broadsheet summarizing Sunday, 6 December 2026 (`14:15 UTC` edition, `1024x1024` PNG): 32 strictly Dec-6-anchored stories across six continents, bright high-contrast Canvas 2D scenes for 300px legibility, richer self-explanatory digest prose, per-item epistemic badges, world map with Levant & Gulf inset, and an explicit `DATE CHECK` exclusion strip.
 
 ## Run it
 

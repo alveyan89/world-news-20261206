@@ -1,9 +1,9 @@
-// Deterministic Canvas 2D editorial artwork & light-ground world atlas (v7)
+// Deterministic Canvas 2D high-contrast bright editorial art & light-ground world atlas (v8)
 (function () {
   function drawBadgeOverlay(ctx, text, x, y, bg, fg) {
     ctx.font = 'bold 9px "Liberation Sans", sans-serif';
     const tw = ctx.measureText(text).width;
-    ctx.fillStyle = bg || 'rgba(14, 29, 52, 0.90)';
+    ctx.fillStyle = bg || 'rgba(14, 29, 52, 0.92)';
     ctx.fillRect(x, y, tw + 10, 14);
     ctx.fillStyle = fg || '#FFFFFF';
     ctx.textAlign = 'left';
@@ -11,43 +11,43 @@
     ctx.fillText(text, x + 5, y + 7.5);
   }
 
-  // [1] Hormuz 5 Tankers Claim (241x74)
+  // [1] Hormuz 5 Tankers Claim (241x72)
   function drawHormuzScene(c) {
     const ctx = c.getContext('2d'), w = c.width, h = c.height;
     const sky = ctx.createLinearGradient(0, 0, 0, h * 0.62);
-    sky.addColorStop(0, '#1B2840');
-    sky.addColorStop(0.65, '#4A3648');
-    sky.addColorStop(1, '#B35D38');
+    sky.addColorStop(0, '#233654');
+    sky.addColorStop(0.65, '#664B58');
+    sky.addColorStop(1, '#D47244');
     ctx.fillStyle = sky;
     ctx.fillRect(0, 0, w, h);
 
-    ctx.fillStyle = '#2B2428';
+    ctx.fillStyle = '#332C30';
     ctx.beginPath(); ctx.moveTo(0, h * 0.6); ctx.lineTo(42, h * 0.44); ctx.lineTo(72, h * 0.6); ctx.closePath(); ctx.fill();
     ctx.beginPath(); ctx.moveTo(w, h * 0.6); ctx.lineTo(w - 48, h * 0.45); ctx.lineTo(w - 78, h * 0.6); ctx.closePath(); ctx.fill();
 
     const sea = ctx.createLinearGradient(0, h * 0.6, 0, h);
-    sea.addColorStop(0, '#162F4A');
-    sea.addColorStop(1, '#0C1A2B');
+    sea.addColorStop(0, '#1C3B5C');
+    sea.addColorStop(1, '#0F2238');
     ctx.fillStyle = sea;
     ctx.fillRect(0, h * 0.6, w, h * 0.4);
 
-    const ships = [[36, 51, 0.72], [80, 48, 0.66], [122, 53, 0.90], [168, 50, 0.78], [206, 52, 0.72]];
+    const ships = [[36, 49, 0.72], [80, 46, 0.66], [122, 51, 0.90], [168, 48, 0.78], [206, 50, 0.72]];
     for (let i = 0; i < ships.length; i++) {
       const sx = ships[i][0], sy = ships[i][1], sc = ships[i][2];
-      const sm = ctx.createLinearGradient(sx, sy, sx + 14, sy - 33 * sc);
-      sm.addColorStop(0, 'rgba(255, 130, 42, 0.85)');
-      sm.addColorStop(0.45, 'rgba(42, 38, 44, 0.88)');
+      const sm = ctx.createLinearGradient(sx, sy, sx + 14, sy - 31 * sc);
+      sm.addColorStop(0, 'rgba(255, 136, 44, 0.88)');
+      sm.addColorStop(0.45, 'rgba(46, 42, 48, 0.88)');
       sm.addColorStop(1, 'rgba(30, 30, 38, 0.08)');
       ctx.fillStyle = sm;
       ctx.beginPath();
       ctx.moveTo(sx - 4, sy - 4);
-      ctx.quadraticCurveTo(sx + 2, sy - 21 * sc, sx + 16, sy - 32 * sc);
-      ctx.lineTo(sx + 25, sy - 30 * sc);
-      ctx.quadraticCurveTo(sx + 10, sy - 14 * sc, sx + 6, sy - 4);
+      ctx.quadraticCurveTo(sx + 2, sy - 20 * sc, sx + 16, sy - 30 * sc);
+      ctx.lineTo(sx + 25, sy - 28 * sc);
+      ctx.quadraticCurveTo(sx + 10, sy - 13 * sc, sx + 6, sy - 4);
       ctx.fill();
 
       const gl = ctx.createRadialGradient(sx, sy - 5, 1, sx, sy - 5, 10 * sc);
-      gl.addColorStop(0, '#FFE488');
+      gl.addColorStop(0, '#FFE894');
       gl.addColorStop(0.5, '#FF682B');
       gl.addColorStop(1, 'rgba(255, 68, 20, 0)');
       ctx.fillStyle = gl;
@@ -61,27 +61,27 @@
       ctx.fillStyle = '#EAE6DC';
       ctx.fillRect(sx + 5 * sc, sy - 5 * sc, 4.5 * sc, 5 * sc);
     }
-    drawBadgeOverlay(ctx, '5 SHIPS · IRGC CLAIM', 6, h - 18, 'rgba(176, 36, 30, 0.94)');
+    drawBadgeOverlay(ctx, '5 SHIPS · IRGC CLAIM', 6, h - 18, 'rgba(176, 36, 30, 0.95)');
   }
 
-  // [2] Israel Knesset 27-27 Deadline (241x74)
+  // [2] Israel Knesset 27-27 Deadline (241x72)
   function drawKnessetScene(c) {
     const ctx = c.getContext('2d'), w = c.width, h = c.height;
     const bg = ctx.createLinearGradient(0, 0, 0, h);
-    bg.addColorStop(0, '#E3ECF5');
-    bg.addColorStop(0.7, '#C4D5E6');
-    bg.addColorStop(1, '#9BAAB8');
+    bg.addColorStop(0, '#E8F0F8');
+    bg.addColorStop(0.7, '#C9DAEA');
+    bg.addColorStop(1, '#A4B4C4');
     ctx.fillStyle = bg;
     ctx.fillRect(0, 0, w, h);
 
     ctx.fillStyle = '#DDD0BA';
-    ctx.fillRect(14, 20, 90, 38);
+    ctx.fillRect(14, 19, 90, 38);
     ctx.fillStyle = '#2B3E58';
-    for (let x = 22; x < 98; x += 12) ctx.fillRect(x, 24, 6, 32);
+    for (let x = 22; x < 98; x += 12) ctx.fillRect(x, 23, 6, 32);
     ctx.fillStyle = '#B8A990';
-    ctx.fillRect(10, 16, 98, 5);
+    ctx.fillRect(10, 15, 98, 5);
 
-    const cx = 178, cy = 53;
+    const cx = 178, cy = 52;
     const rows = [27, 35, 43], perRow = [14, 18, 22];
     for (let r = 0; r < rows.length; r++) {
       const rad = rows[r], cnt = perRow[r];
@@ -95,122 +95,123 @@
     ctx.fillStyle = '#11151D';
     ctx.font = 'bold 12px "Liberation Sans", sans-serif';
     ctx.textAlign = 'center';
-    ctx.fillText('27 - 27', cx, 50);
+    ctx.fillText('27 - 27', cx, 49);
 
     drawBadgeOverlay(ctx, 'DEADLINE TONIGHT', 6, h - 18, 'rgba(14, 29, 52, 0.92)');
   }
 
-  // [3] Wall Street 23/5 Trading Launch (241x74)
+  // [3] Wall Street 23/5 Trading Launch (241x72)
   function drawWallStScene(c) {
     const ctx = c.getContext('2d'), w = c.width, h = c.height;
     const bg = ctx.createLinearGradient(0, 0, w, h);
-    bg.addColorStop(0, '#0D1E2E'); bg.addColorStop(1, '#163549');
+    bg.addColorStop(0, '#E6F2EE'); bg.addColorStop(1, '#CFE7E0');
     ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
 
-    ctx.strokeStyle = 'rgba(110, 210, 190, 0.14)'; ctx.lineWidth = 0.8;
+    ctx.strokeStyle = 'rgba(21, 115, 89, 0.14)'; ctx.lineWidth = 0.8;
     for (let x = 20; x < w; x += 28) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, h); ctx.stroke(); }
     for (let y = 16; y < h; y += 20) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
 
-    const pts = [[12, 56], [44, 50], [76, 53], [108, 40], [142, 43], [176, 26], [212, 20], [234, 14]];
-    const grad = ctx.createLinearGradient(0, 14, 0, h);
-    grad.addColorStop(0, 'rgba(72, 219, 174, 0.42)');
-    grad.addColorStop(1, 'rgba(72, 219, 174, 0.02)');
+    const pts = [[12, 54], [44, 48], [76, 51], [108, 38], [142, 41], [176, 24], [212, 18], [234, 12]];
+    const grad = ctx.createLinearGradient(0, 12, 0, h);
+    grad.addColorStop(0, 'rgba(21, 115, 89, 0.30)');
+    grad.addColorStop(1, 'rgba(21, 115, 89, 0.04)');
     ctx.fillStyle = grad;
     ctx.beginPath(); ctx.moveTo(pts[0][0], h);
     for (let i = 0; i < pts.length; i++) ctx.lineTo(pts[i][0], pts[i][1]);
     ctx.lineTo(pts[pts.length - 1][0], h); ctx.closePath(); ctx.fill();
 
-    ctx.strokeStyle = '#5FE8BC'; ctx.lineWidth = 2.2;
+    ctx.strokeStyle = '#157359'; ctx.lineWidth = 2.5;
     ctx.beginPath();
     for (let i = 0; i < pts.length; i++) {
       if (i === 0) ctx.moveTo(pts[i][0], pts[i][1]); else ctx.lineTo(pts[i][0], pts[i][1]);
     }
     ctx.stroke();
 
-    ctx.beginPath(); ctx.arc(46, 26, 15.5, 0, Math.PI * 2);
-    ctx.fillStyle = 'rgba(255, 255, 255, 0.95)'; ctx.fill();
-    ctx.strokeStyle = '#18A87A'; ctx.lineWidth = 2.5;
-    ctx.beginPath(); ctx.arc(46, 26, 15.5, -Math.PI / 2, Math.PI * 1.42); ctx.stroke();
+    ctx.beginPath(); ctx.arc(46, 25, 15, 0, Math.PI * 2);
+    ctx.fillStyle = '#FFFFFF'; ctx.fill();
+    ctx.strokeStyle = '#157359'; ctx.lineWidth = 2.5;
+    ctx.beginPath(); ctx.arc(46, 25, 15, -Math.PI / 2, Math.PI * 1.42); ctx.stroke();
     ctx.fillStyle = '#0D1E2E'; ctx.font = 'bold 10px "Liberation Sans", sans-serif';
-    ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('23/5', 46, 26.5);
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('23/5', 46, 25.5);
 
     drawBadgeOverlay(ctx, 'SUN 9 P.M. ET LAUNCH', 6, h - 18, 'rgba(18, 94, 72, 0.94)');
   }
 
-  // [4] Gambia Glass Marble Count (241x74)
+  // [4] Gambia Glass Marble Count (241x72)
   function drawGambiaScene(c) {
     const ctx = c.getContext('2d'), w = c.width, h = c.height;
     const sky = ctx.createLinearGradient(0, 0, 0, h);
-    sky.addColorStop(0, '#D47635'); sky.addColorStop(0.62, '#ECC06A'); sky.addColorStop(1, '#583A26');
+    sky.addColorStop(0, '#E68D45'); sky.addColorStop(0.62, '#F3CA7A'); sky.addColorStop(1, '#704B32');
     ctx.fillStyle = sky; ctx.fillRect(0, 0, w, h);
 
     const sun = ctx.createRadialGradient(44, 24, 3, 44, 24, 42);
-    sun.addColorStop(0, 'rgba(255, 248, 210, 0.92)'); sun.addColorStop(1, 'rgba(255, 195, 92, 0)');
+    sun.addColorStop(0, 'rgba(255, 250, 218, 0.95)'); sun.addColorStop(1, 'rgba(255, 195, 92, 0)');
     ctx.fillStyle = sun; ctx.fillRect(0, 0, w, h);
 
-    ctx.fillStyle = '#6D4329';
-    ctx.beginPath(); ctx.moveTo(0, 53); ctx.quadraticCurveTo(w * 0.4, 44, w, 55); ctx.lineTo(w, h); ctx.lineTo(0, h); ctx.fill();
+    ctx.fillStyle = '#7C4E32';
+    ctx.beginPath(); ctx.moveTo(0, 52); ctx.quadraticCurveTo(w * 0.4, 43, w, 54); ctx.lineTo(w, h); ctx.lineTo(0, h); ctx.fill();
 
     const drums = [92, 140, 188], cols = ['#2A7F62', '#C94436', '#D49A2A'];
     for (let i = 0; i < drums.length; i++) {
       const dx = drums[i];
-      ctx.fillStyle = 'rgba(20, 12, 8, 0.42)';
-      ctx.beginPath(); ctx.ellipse(dx + 2, 54, 13, 3.0, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = 'rgba(20, 12, 8, 0.36)';
+      ctx.beginPath(); ctx.ellipse(dx + 2, 53, 13, 3.0, 0, 0, Math.PI * 2); ctx.fill();
       const grad = ctx.createLinearGradient(dx - 11, 0, dx + 11, 0);
       grad.addColorStop(0, '#2B221D'); grad.addColorStop(0.38, cols[i]); grad.addColorStop(1, '#1E1613');
-      ctx.fillStyle = grad; ctx.fillRect(dx - 11, 23, 22, 31);
+      ctx.fillStyle = grad; ctx.fillRect(dx - 11, 22, 22, 31);
       ctx.fillStyle = '#14100E';
-      ctx.beginPath(); ctx.ellipse(dx, 23, 11, 3.4, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.ellipse(dx, 22, 11, 3.4, 0, 0, Math.PI * 2); ctx.fill();
     }
 
-    const marbles = [[112, 10], [128, 15], [140, 20]];
+    const marbles = [[112, 10], [128, 15], [140, 19]];
     for (let i = 0; i < marbles.length; i++) {
       const mx = marbles[i][0], my = marbles[i][1];
       const mg = ctx.createRadialGradient(mx - 1.2, my - 1.2, 0.6, mx, my, 4);
       mg.addColorStop(0, '#FFFFFF'); mg.addColorStop(0.45, '#7DE2C6'); mg.addColorStop(1, '#1A5240');
       ctx.fillStyle = mg; ctx.beginPath(); ctx.arc(mx, my, 3.8, 0, Math.PI * 2); ctx.fill();
     }
-    drawBadgeOverlay(ctx, 'BARROW EARLY LEAD', 6, h - 18, 'rgba(28, 102, 74, 0.92)');
+    drawBadgeOverlay(ctx, 'BARROW EARLY LEAD', 6, h - 18, 'rgba(28, 102, 74, 0.94)');
   }
 
-  // Taller 241x52 Panoramic Medium Card Top-Banners
+  // Bright, Crisp High-Contrast 241x50 Panoramic Medium Card Scenes
   function drawMediumScenes() {
-    // [5] Gaza Al-Daraj Strike & Flooded Tents
+    // [5] Gaza Flooded Tents (bright slate-blue daylight + crisp tents)
     {
       const c = document.getElementById('med-5');
       if (c) {
         const ctx = c.getContext('2d'), w = c.width, h = c.height;
         const g = ctx.createLinearGradient(0, 0, 0, h);
-        g.addColorStop(0, '#283648'); g.addColorStop(1, '#58718A');
+        g.addColorStop(0, '#CFDCE8'); g.addColorStop(1, '#9EB6CA');
         ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
-        ctx.fillStyle = '#3B607E'; ctx.fillRect(0, 36, w, 16);
+        ctx.fillStyle = '#5C85A6'; ctx.fillRect(0, 35, w, 15);
         for (let x = 16; x < 146; x += 32) {
-          ctx.fillStyle = '#EAE4D8';
-          ctx.beginPath(); ctx.moveTo(x, 36); ctx.lineTo(x + 13, 18); ctx.lineTo(x + 26, 36); ctx.closePath(); ctx.fill();
+          ctx.fillStyle = '#FFFFFF';
+          ctx.beginPath(); ctx.moveTo(x, 35); ctx.lineTo(x + 13, 17); ctx.lineTo(x + 26, 35); ctx.closePath(); ctx.fill();
+          ctx.strokeStyle = '#6C7D8E'; ctx.lineWidth = 0.8; ctx.stroke();
         }
-        ctx.strokeStyle = 'rgba(220, 238, 255, 0.55)'; ctx.lineWidth = 1;
-        for (let x = 14; x < w; x += 20) { ctx.beginPath(); ctx.moveTo(x, 2); ctx.lineTo(x - 7, 26); ctx.stroke(); }
+        ctx.strokeStyle = 'rgba(46, 92, 134, 0.45)'; ctx.lineWidth = 1;
+        for (let x = 14; x < w; x += 20) { ctx.beginPath(); ctx.moveTo(x, 2); ctx.lineTo(x - 7, 25); ctx.stroke(); }
         drawBadgeOverlay(ctx, 'STRIKE & TENT FLOODS', 118, h - 18, 'rgba(176, 36, 30, 0.92)');
       }
     }
-    // [6] Azores Sao Miguel Flash Floods
+    // [6] Azores Sao Miguel Flash Floods (bright coastal blue + red roofs)
     {
       const c = document.getElementById('med-6');
       if (c) {
         const ctx = c.getContext('2d'), w = c.width, h = c.height;
         const g = ctx.createLinearGradient(0, 0, 0, h);
-        g.addColorStop(0, '#203347'); g.addColorStop(1, '#4C7192');
+        g.addColorStop(0, '#D4E4F2'); g.addColorStop(1, '#A4C2DC');
         ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
-        ctx.fillStyle = '#31506E'; ctx.fillRect(0, 34, w, 18);
+        ctx.fillStyle = '#3F6F96'; ctx.fillRect(0, 33, w, 17);
         for (let x = 16; x < 120; x += 30) {
-          ctx.fillStyle = '#F5F1E8'; ctx.fillRect(x, 20, 21, 14);
-          ctx.fillStyle = '#B84B39';
-          ctx.beginPath(); ctx.moveTo(x - 2, 20); ctx.lineTo(x + 10.5, 10); ctx.lineTo(x + 23, 20); ctx.fill();
+          ctx.fillStyle = '#FFFFFF'; ctx.fillRect(x, 19, 21, 14);
+          ctx.fillStyle = '#C93B30';
+          ctx.beginPath(); ctx.moveTo(x - 2, 19); ctx.lineTo(x + 10.5, 9); ctx.lineTo(x + 23, 19); ctx.fill();
         }
-        ctx.save(); ctx.translate(166, 36); ctx.rotate(-0.18);
+        ctx.save(); ctx.translate(166, 35); ctx.rotate(-0.18);
         ctx.fillStyle = '#C93B30'; ctx.fillRect(-14, -5, 28, 9);
         ctx.restore();
-        drawBadgeOverlay(ctx, 'SAO MIGUEL FLOODS', 6, h - 18, 'rgba(14, 29, 52, 0.88)');
+        drawBadgeOverlay(ctx, 'SAO MIGUEL FLOODS', 6, h - 18, 'rgba(14, 29, 52, 0.90)');
       }
     }
     // [7] Australia 46C Heat Dome
@@ -219,30 +220,31 @@
       if (c) {
         const ctx = c.getContext('2d'), w = c.width, h = c.height;
         const g = ctx.createLinearGradient(0, 0, w, 0);
-        g.addColorStop(0, '#B54026'); g.addColorStop(0.6, '#E87E31'); g.addColorStop(1, '#F2AF4A');
+        g.addColorStop(0, '#F7D08A'); g.addColorStop(0.6, '#F29F4B'); g.addColorStop(1, '#E05A2B');
         ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
-        ctx.fillStyle = '#FFF1B8';
-        ctx.beginPath(); ctx.arc(46, 23, 15, 0, Math.PI * 2); ctx.fill();
-        ctx.fillStyle = '#6E2B1C';
-        ctx.beginPath(); ctx.moveTo(0, h); ctx.lineTo(0, 40); ctx.quadraticCurveTo(110, 29, w, 42); ctx.lineTo(w, h); ctx.fill();
-        drawBadgeOverlay(ctx, '46°C INLAND PEAK', 124, h - 18, 'rgba(120, 24, 18, 0.92)');
+        ctx.fillStyle = '#D93B26';
+        ctx.beginPath(); ctx.arc(46, 22, 14, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#8A331C';
+        ctx.beginPath(); ctx.moveTo(0, h); ctx.lineTo(0, 39); ctx.quadraticCurveTo(110, 29, w, 40); ctx.lineTo(w, h); ctx.fill();
+        drawBadgeOverlay(ctx, '46°C INLAND PEAK', 124, h - 18, 'rgba(130, 24, 18, 0.94)');
       }
     }
-    // [8] Northern Cyprus Dual Polls (227,642)
+    // [8] Northern Cyprus Dual Polls (bright editorial slate-cream)
     {
       const c = document.getElementById('med-8');
       if (c) {
         const ctx = c.getContext('2d'), w = c.width, h = c.height;
         const g = ctx.createLinearGradient(0, 0, w, 0);
-        g.addColorStop(0, '#1D334D'); g.addColorStop(1, '#315175');
+        g.addColorStop(0, '#E3ECF5'); g.addColorStop(1, '#CAD9EA');
         ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
-        [36, 80].forEach((bx, idx) => {
-          ctx.fillStyle = '#EAE4D8'; ctx.fillRect(bx - 12, 18, 24, 26);
-          ctx.fillStyle = '#182433'; ctx.fillRect(bx - 7, 21, 14, 2.5);
-          ctx.fillStyle = idx === 0 ? '#D48A28' : '#409BC2';
-          ctx.fillRect(bx - 5, 10, 10, 11);
+        [34, 76].forEach((bx, idx) => {
+          ctx.fillStyle = '#FFFFFF'; ctx.fillRect(bx - 12, 17, 24, 25);
+          ctx.strokeStyle = '#2B3E58'; ctx.lineWidth = 1; ctx.strokeRect(bx - 12, 17, 24, 25);
+          ctx.fillStyle = '#182433'; ctx.fillRect(bx - 7, 20, 14, 2.5);
+          ctx.fillStyle = idx === 0 ? '#D48A28' : '#27539E';
+          ctx.fillRect(bx - 5, 9, 10, 11);
         });
-        drawBadgeOverlay(ctx, '227,642 VOTERS · 998 SITES', 102, h - 18, 'rgba(14, 29, 52, 0.9)');
+        drawBadgeOverlay(ctx, '227,642 VOTERS · 998 SITES', 100, h - 18, 'rgba(14, 29, 52, 0.92)');
       }
     }
     // [9] Ladakh Congress ~50/100 Win
@@ -251,64 +253,65 @@
       if (c) {
         const ctx = c.getContext('2d'), w = c.width, h = c.height;
         const g = ctx.createLinearGradient(0, 0, 0, h);
-        g.addColorStop(0, '#223A58'); g.addColorStop(1, '#5F7E9C');
+        g.addColorStop(0, '#DCE8F5'); g.addColorStop(1, '#AFC6DE');
         ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
-        ctx.fillStyle = '#DCE6F0';
-        ctx.beginPath(); ctx.moveTo(0, h); ctx.lineTo(36, 15); ctx.lineTo(68, 33); ctx.lineTo(106, 11); ctx.lineTo(146, h); ctx.fill();
-        ctx.fillStyle = '#16273B';
-        ctx.fillRect(0, 42, w, 10);
-        drawBadgeOverlay(ctx, '~50/100 SEATS · CONGRESS', 96, h - 18, 'rgba(18, 94, 72, 0.92)');
+        ctx.fillStyle = '#FFFFFF';
+        ctx.beginPath(); ctx.moveTo(0, h); ctx.lineTo(36, 13); ctx.lineTo(68, 31); ctx.lineTo(106, 10); ctx.lineTo(146, h); ctx.fill();
+        ctx.strokeStyle = '#6A839E'; ctx.lineWidth = 1; ctx.stroke();
+        ctx.fillStyle = '#233A54'; ctx.fillRect(0, 41, w, 9);
+        drawBadgeOverlay(ctx, '~50/100 SEATS · CONGRESS', 96, h - 18, 'rgba(18, 94, 72, 0.94)');
       }
     }
-    // [10] AI Crypto Flaws & Bitcoin
+    // [10] AI Crypto Flaws & Bitcoin (bright mint-paper schematic)
     {
       const c = document.getElementById('med-10');
       if (c) {
         const ctx = c.getContext('2d'), w = c.width, h = c.height;
-        ctx.fillStyle = '#122230'; ctx.fillRect(0, 0, w, h);
-        ctx.strokeStyle = 'rgba(100, 210, 185, 0.22)'; ctx.lineWidth = 0.8;
+        ctx.fillStyle = '#E6F2EE'; ctx.fillRect(0, 0, w, h);
+        ctx.strokeStyle = 'rgba(21, 115, 89, 0.16)'; ctx.lineWidth = 0.8;
         for (let x = 12; x < w; x += 20) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x - 10, h); ctx.stroke(); }
-        ctx.strokeStyle = '#F2AF4A'; ctx.lineWidth = 2.2;
-        ctx.strokeRect(24, 22, 20, 18);
-        ctx.beginPath(); ctx.arc(34, 22, 7, Math.PI, 0); ctx.stroke();
-        drawBadgeOverlay(ctx, 'AI -> NSA PQC', 138, h - 18, 'rgba(18, 94, 72, 0.92)');
+        ctx.fillStyle = '#E89B2D';
+        ctx.fillRect(24, 21, 20, 17);
+        ctx.strokeStyle = '#1D334D'; ctx.lineWidth = 2.2;
+        ctx.beginPath(); ctx.arc(34, 21, 7, Math.PI, 0); ctx.stroke();
+        drawBadgeOverlay(ctx, 'AI -> NSA PQC', 138, h - 18, 'rgba(18, 94, 72, 0.94)');
       }
     }
-    // [11] China Space Test Shiyan-33
+    // [11] China Space Test Shiyan-33 (crisp sky-slate trajectory)
     {
       const c = document.getElementById('med-11');
       if (c) {
         const ctx = c.getContext('2d'), w = c.width, h = c.height;
-        ctx.fillStyle = '#0D1526'; ctx.fillRect(0, 0, w, h);
-        ctx.strokeStyle = '#E04A3F'; ctx.setLineDash([3, 3]); ctx.lineWidth = 1.6;
-        ctx.beginPath(); ctx.moveTo(18, 42); ctx.quadraticCurveTo(72, 12, 124, 26); ctx.stroke();
+        ctx.fillStyle = '#E2EAF4'; ctx.fillRect(0, 0, w, h);
+        ctx.strokeStyle = '#C93B30'; ctx.setLineDash([3, 3]); ctx.lineWidth = 1.8;
+        ctx.beginPath(); ctx.moveTo(18, 40); ctx.quadraticCurveTo(72, 11, 124, 25); ctx.stroke();
         ctx.setLineDash([]);
-        ctx.fillStyle = '#89B8EA'; ctx.fillRect(18, 12, 20, 9);
-        ctx.fillStyle = '#F2AF4A'; ctx.beginPath(); ctx.arc(124, 26, 4.5, 0, Math.PI * 2); ctx.fill();
-        drawBadgeOverlay(ctx, 'SHIYAN-33 TEST', 138, h - 18, 'rgba(176, 36, 30, 0.9)');
+        ctx.fillStyle = '#1E4A7A'; ctx.fillRect(18, 11, 20, 9);
+        ctx.fillStyle = '#C93B30'; ctx.beginPath(); ctx.arc(124, 25, 4.5, 0, Math.PI * 2); ctx.fill();
+        drawBadgeOverlay(ctx, 'SHIYAN-33 TEST', 138, h - 18, 'rgba(176, 36, 30, 0.92)');
       }
     }
-    // [12] F1 Hadjar Pole & UK Snooker Final
+    // [12] F1 Hadjar Pole & UK Snooker Final (crisp cream + snooker green)
     {
       const c = document.getElementById('med-12');
       if (c) {
         const ctx = c.getContext('2d'), w = c.width, h = c.height;
         const g = ctx.createLinearGradient(0, 0, w, 0);
-        g.addColorStop(0, '#1B2B42'); g.addColorStop(0.55, '#19543C'); g.addColorStop(1, '#2D2722');
+        g.addColorStop(0, '#EDF2F7'); g.addColorStop(0.55, '#DCEEE4'); g.addColorStop(1, '#F3EDE2');
         ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
         for (let r = 0; r < 3; r++) {
           for (let col = 0; col < 5; col++) {
-            ctx.fillStyle = (r + col) % 2 === 0 ? '#FFFFFF' : '#11151D';
-            ctx.fillRect(14 + col * 7, 12 + r * 7, 7, 7);
+            ctx.fillStyle = (r + col) % 2 === 0 ? '#11151D' : '#FFFFFF';
+            ctx.fillRect(14 + col * 7, 11 + r * 7, 7, 7);
           }
         }
-        ctx.fillStyle = '#E04A3F'; ctx.fillRect(58, 28, 44, 7);
+        ctx.fillStyle = '#C93B30'; ctx.fillRect(58, 27, 44, 7);
         drawBadgeOverlay(ctx, 'F1 & SNOOKER FINAL', 112, h - 18, 'rgba(14, 29, 52, 0.92)');
       }
     }
   }
 
-  // Light-ground World Atlas + Levant & Gulf Inset (328x230)
+  // Light-ground World Atlas + Levant & Gulf Inset (328x246)
   function drawWhereAtlas(c) {
     const ctx = c.getContext('2d'), w = c.width, h = c.height;
     ctx.fillStyle = '#D8E6F2';
@@ -376,7 +379,7 @@
       { n: '20', lon: 21.8, lat: 61.5, col: '#27539E' },  // Finland Pori
       { n: '24', lon: -85.0, lat: 32.0, col: '#1F788C' }, // Georgia SEC
       { n: '26', lon: -0.4, lat: 39.5, col: '#27539E' },  // Valencia Marathon
-      { n: '28', lon: 23.0, lat: -3.5, col: '#BA7714' }   // DRC Ebola
+      { n: '28', lon: 78.9, lat: 21.0, col: '#6D3A8C' }   // India 132nd Amendment
     ];
 
     for (let i = 0; i < worldPins.length; i++) {
@@ -389,7 +392,7 @@
     ctx.strokeRect(bx1, by1, bx2 - bx1, by2 - by1);
     ctx.setLineDash([]);
 
-    const ix = 6, iy = 136, iw = 144, ih = 88;
+    const ix = 6, iy = 152, iw = 144, ih = 88;
     ctx.fillStyle = 'rgba(248, 244, 236, 0.97)'; ctx.fillRect(ix, iy, iw, ih);
     ctx.strokeStyle = '#6E7F91'; ctx.lineWidth = 1; ctx.strokeRect(ix, iy, iw, ih);
 
@@ -413,7 +416,7 @@
     drawPin(ix + 116, iy + 74, '12', '#B92B27', 6.0);// Abu Dhabi
   }
 
-  window.renderBroadsheetV7 = function () {
+  window.renderBroadsheetV8 = function () {
     const s1 = document.getElementById('lead-1'); if (s1) drawHormuzScene(s1);
     const s2 = document.getElementById('lead-2'); if (s2) drawKnessetScene(s2);
     const s3 = document.getElementById('lead-3'); if (s3) drawWallStScene(s3);
@@ -423,8 +426,8 @@
   };
 
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', window.renderBroadsheetV7);
+    document.addEventListener('DOMContentLoaded', window.renderBroadsheetV8);
   } else {
-    window.renderBroadsheetV7();
+    window.renderBroadsheetV8();
   }
 })();
