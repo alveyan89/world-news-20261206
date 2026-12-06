@@ -306,7 +306,7 @@
           }
         }
         ctx.fillStyle = '#C93B30'; ctx.fillRect(58, 27, 44, 7);
-        drawBadgeOverlay(ctx, 'F1 & SNOOKER FINAL', 112, h - 18, 'rgba(14, 29, 52, 0.92)');
+        drawBadgeOverlay(ctx, 'VERSTAPPEN WINS F1', 108, h - 18, 'rgba(14, 29, 52, 0.92)');
       }
     }
   }
