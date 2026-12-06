@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 272" width="540" height="272">
+  <defs>
+    <clipPath id="map-clip">
+      <rect x="0" y="0" width="540" height="272" rx="3" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#map-clip)">
+    <!-- Archival Ocean Base -->
+    <rect width="540" height="272" fill="#dce6ea" />
+
+    <!-- Latitude / Longitude Graticule -->
+    <g stroke="#c4d3d9" stroke-width="0.7">
+      <line x1="0" y1="54" x2="540" y2="54" />
+      <line x1="0" y1="108" x2="540" y2="108" />
+      <line x1="0" y1="158" x2="540" y2="158" stroke="#aebfc7" stroke-dasharray="3 3" />
+      <line x1="0" y1="212" x2="540" y2="212" />
+      <line x1="90" y1="0" x2="90" y2="272" />
+      <line x1="180" y1="0" x2="180" y2="272" />
+      <line x1="270" y1="0" x2="270" y2="272" />
+      <line x1="360" y1="0" x2="360" y2="272" />
+      <line x1="450" y1="0" x2="450" y2="272" />
+    </g>
+
+    <!-- Stylized World Landmasses -->
+    <g fill="#cfc5b4" stroke="#7d7466" stroke-width="0.85" stroke-linejoin="round">
+      <!-- Greenland -->
+      <path d="M188,12 L222,8 L234,26 L212,42 L192,34 Z" />
+      <!-- North America -->
+      <path d="M32,36 L88,24 L152,26 L180,46 L165,68 L142,84 L132,102 L116,112 L120,126 L134,136 L124,142 L106,128 L88,108 L68,94 L56,64 L28,54 Z" />
+      <!-- Caribbean -->
+      <path d="M138,118 L156,120 L158,126 L140,125 Z" />
+      <!-- South America -->
+      <path d="M144,142 L174,138 L206,156 L214,178 L194,218 L178,248 L166,254 L158,218 L150,180 Z" />
+      <!-- UK & Ireland -->
+      <path d="M254,48 L266,46 L268,62 L254,64 Z" />
+      <!-- Continental Europe -->
+      <path d="M268,30 L310,20 L332,36 L330,68 L314,82 L296,86 L284,78 L272,82 L262,68 L272,56 Z" />
+      <!-- Africa -->
+      <path d="M254,96 L296,92 L322,106 L346,138 L344,158 L326,184 L314,218 L294,226 L282,194 L276,162 L248,148 L240,124 Z" />
+      <!-- Madagascar -->
+      <path d="M336,188 L345,184 L344,208 L334,208 Z" />
+      <!-- Middle East & Arabian Peninsula -->
+      <path d="M318,92 L352,92 L366,108 L358,132 L336,136 L322,114 Z" />
+      <!-- Eurasia / Russia / Asia -->
+      <path d="M330,24 L424,16 L496,26 L516,46 L484,68 L470,94 L448,118 L430,124 L418,146 L406,128 L392,144 L378,122 L356,108 L330,84 Z" />
+      <!-- Japan -->
+      <path d="M474,78 L486,74 L488,96 L476,100 Z" />
+      <!-- Taiwan & Philippines -->
+      <path d="M452,112 L458,112 L458,122 L452,120 Z" />
+      <path d="M454,132 L466,132 L468,152 L456,150 Z" />
+      <!-- Indonesia / SE Asia Islands -->
+      <path d="M412,158 L436,162 L442,172 L418,170 Z" />
+      <path d="M432,174 L464,176 L464,184 L432,182 Z" />
+      <!-- Australia & New Zealand -->
+      <path d="M440,196 L486,192 L506,214 L494,238 L458,236 L438,218 Z" />
+      <path d="M518,232 L528,226 L526,246 L514,248 Z" />
+    </g>
+
+    <!-- Subtle Hotzone Callout Halo around Hormuz / Middle East -->
+    <circle cx="342" cy="108" r="30" fill="rgba(184, 51, 36, 0.10)" stroke="#b83324" stroke-width="0.9" stroke-dasharray="2.5 2.5" />
+
+    <!-- Continent Labels -->
+    <g font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="8" font-weight="700" fill="#5b5449" letter-spacing="1">
+      <text x="72" y="52">N. AMERICA</text>
+      <text x="152" y="182">S. AMERICA</text>
+      <text x="275" y="42">EUROPE</text>
+      <text x="276" y="176">AFRICA</text>
+      <text x="392" y="64">ASIA</text>
+      <text x="448" y="218">OCEANIA</text>
+    </g>
+
+    <!-- Numbered Pins (Color-coded by Region) -->
+    <!-- Americas (#6b3fa0) -->
+    <g font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="8" font-weight="800" text-anchor="middle" dominant-baseline="central">
+      <g transform="translate(88, 92)"><circle r="7.5" fill="#6b3fa0" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">13</text></g>
+      <g transform="translate(123, 102)"><circle r="7.5" fill="#6b3fa0" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">10</text></g>
+      <g transform="translate(145, 86)"><circle r="7.5" fill="#141413" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">25</text></g>
+      <g transform="translate(170, 140)"><circle r="7.5" fill="#6b3fa0" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">12</text></g>
+      <g transform="translate(186, 224)"><circle r="7.5" fill="#6b3fa0" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">11</text></g>
+
+      <!-- Europe & OECD (#1d5768) -->
+      <g transform="translate(260, 56)"><circle r="7.5" fill="#1d5768" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">18</text></g>
+      <g transform="translate(248, 74)"><circle r="7.5" fill="#141413" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">24</text></g>
+      <g transform="translate(279, 64)"><circle r="7.5" fill="#1d5768" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">16</text></g>
+      <g transform="translate(289, 81)"><circle r="7.5" fill="#1d5768" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">17</text></g>
+      <g transform="translate(299, 69)"><circle r="7.5" fill="#1d5768" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">15</text></g>
+      <g transform="translate(317, 63)"><circle r="7.5" fill="#1d5768" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">14</text></g>
+
+      <!-- Africa (#2b6e4b) -->
+      <g transform="translate(244, 134)"><circle r="7.5" fill="#2b6e4b" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">7</text></g>
+      <g transform="translate(304, 165)"><circle r="7.5" fill="#2b6e4b" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">9</text></g>
+      <g transform="translate(338, 151)"><circle r="7.5" fill="#2b6e4b" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">8</text></g>
+
+      <!-- Middle East (#b83324) -->
+      <g transform="translate(315, 96)"><circle r="7.5" fill="#b83324" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">2</text></g>
+      <g transform="translate(325, 111)"><circle r="7.5" fill="#b83324" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">3</text></g>
+      <g transform="translate(338, 123)"><circle r="7.5" fill="#b83324" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">5</text></g>
+      <g transform="translate(350, 110)"><circle r="7.5" fill="#b83324" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">4</text></g>
+      <g transform="translate(362, 98)"><circle r="7.5" fill="#b83324" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">1</text></g>
+      <g transform="translate(352, 85)"><circle r="7.5" fill="#b83324" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">6</text></g>
+      <g transform="translate(369, 126)"><circle r="7.5" fill="#141413" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">26</text></g>
+
+      <!-- Asia-Pacific (#8e671e) -->
+      <g transform="translate(384, 102)"><circle r="7.5" fill="#8e671e" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">19</text></g>
+      <g transform="translate(392, 144)"><circle r="7.5" fill="#8e671e" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">22</text></g>
+      <g transform="translate(439, 173)"><circle r="7.5" fill="#8e671e" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">20</text></g>
+      <g transform="translate(480, 91)"><circle r="7.5" fill="#8e671e" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">21</text></g>
+      <g transform="translate(495, 222)"><circle r="7.5" fill="#8e671e" stroke="#f6f1e7" stroke-width="1.2"/><text fill="#ffffff">23</text></g>
+    </g>
+
+    <!-- Map Legend Strip -->
+    <rect x="8" y="246" width="332" height="20" rx="3" fill="rgba(246, 241, 231, 0.92)" stroke="#c8beab" stroke-width="0.8" />
+    <g font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="8.2" font-weight="800" dominant-baseline="central">
+      <circle cx="19" cy="256" r="4" fill="#b83324" /><text x="26" y="256" fill="#141413">MIDEAST</text>
+      <circle cx="77" cy="256" r="4" fill="#2b6e4b" /><text x="84" y="256" fill="#141413">AFRICA</text>
+      <circle cx="129" cy="256" r="4" fill="#6b3fa0" /><text x="136" y="256" fill="#141413">AMERICAS</text>
+      <circle cx="192" cy="256" r="4" fill="#1d5768" /><text x="199" y="256" fill="#141413">EUROPE</text>
+      <circle cx="246" cy="256" r="4" fill="#8e671e" /><text x="253" y="256" fill="#141413">ASIA-PAC</text>
+      <circle cx="305" cy="256" r="4" fill="#141413" /><text x="312" y="256" fill="#141413">GLOBAL</text>
+    </g>
+  </g>
+</svg>
