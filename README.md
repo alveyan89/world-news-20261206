@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261206/alveyan89/world-news-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 [![reward](https://make.fun/badge/news-image-20261206/alveyan89/world-news-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
-Illustrated global editorial broadsheet summarizing Sunday, 6 December 2026 (`1024x1024` PNG): painted Strait of Hormuz lead centerpiece, color-coded 18-dateline world atlas, Knesset 27-27 hemicycle, 4 bespoke regional scenes, and multi-wire verified dispatches across six continents.
+Date-checked global editorial broadsheet summarizing Sunday, 6 December 2026 (`1024x1024` PNG): 32 dated stories across six continents, UTC timeline strip, 6-metric bar, 12 Canvas 2D editorial scenes, epistemic certainty badges, world map with Levant & Gulf inset, and an explicit `DATE CHECK` exclusion strip.
 
 ## Run it
 
