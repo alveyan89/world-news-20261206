@@ -46,7 +46,7 @@ body {
 .masthead {
   background: var(--navy);
   color: #FAF6EE;
-  padding: 8px 14px 7px;
+  padding: 7px 14px 7px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -74,7 +74,7 @@ body {
 .mast-deck {
   font-family: var(--serif);
   font-style: italic;
-  font-size: 11.5px;
+  font-size: 11.4px;
   color: #DCE5F2;
   margin-top: 2px;
 }
@@ -82,10 +82,10 @@ body {
 .mast-badge {
   background: var(--crimson);
   color: #FFFFFF;
-  padding: 7px 14px;
+  padding: 6px 14px;
   text-align: center;
   border-radius: 2px;
-  min-width: 158px;
+  min-width: 162px;
 }
 
 .mast-badge-top {
@@ -106,7 +106,7 @@ body {
 .mast-badge-sub {
   font-size: 8.5px;
   font-weight: 700;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: #FFE4DF;
 }
@@ -116,7 +116,7 @@ body {
   background: #1A2D4A;
   color: #F3EFE7;
   padding: 4px 10px;
-  font-size: 9.8px;
+  font-size: 9.7px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -164,7 +164,7 @@ body {
 }
 
 .stat-desc {
-  font-size: 9.2px;
+  font-size: 9.1px;
   line-height: 1.2;
   color: var(--ink-body);
 }
@@ -181,13 +181,13 @@ body {
   border: 1px solid var(--rule);
   display: flex;
   flex-direction: column;
-  height: 244px;
+  height: 248px;
 }
 
 .lead-canvas {
   display: block;
   width: 241px;
-  height: 76px;
+  height: 78px;
 }
 
 .lead-body {
@@ -219,7 +219,7 @@ body {
   border-radius: 50%;
   background: var(--crimson);
   color: #FFFFFF;
-  font-size: 9px;
+  font-size: 8.8px;
   font-weight: 700;
 }
 
@@ -230,7 +230,7 @@ body {
 
 .lead-headline {
   font-family: var(--serif);
-  font-size: 15.8px;
+  font-size: 15.6px;
   font-weight: 700;
   line-height: 1.12;
   color: var(--ink);
@@ -238,16 +238,15 @@ body {
 }
 
 .lead-copy {
-  font-size: 10.6px;
-  line-height: 1.3;
+  font-size: 10.5px;
+  line-height: 1.29;
   color: var(--ink-body);
-  margin-bottom: 4px;
 }
 
 .why-box {
   border-left: 2.5px solid var(--navy);
   padding-left: 6px;
-  font-size: 9.8px;
+  font-size: 9.7px;
   line-height: 1.24;
   color: var(--ink-muted);
   margin-bottom: 4px;
@@ -255,7 +254,7 @@ body {
 
 .why-box strong {
   color: var(--navy);
-  font-size: 9px;
+  font-size: 8.8px;
   letter-spacing: 0.03em;
 }
 
@@ -272,7 +271,7 @@ body {
   display: inline-block;
   padding: 1.5px 4.5px;
   border-radius: 2px;
-  font-size: 8px;
+  font-size: 7.8px;
   font-weight: 700;
   letter-spacing: 0.04em;
   color: #FFFFFF;
@@ -285,7 +284,7 @@ body {
 .t-confirmed { background: #1E6B47; }
 .t-reported { background: #A3610E; }
 
-/* Band 5: 8 Medium Illustrated Cards */
+/* Band 5: 8 Horizontal-Split Medium Cards */
 .med-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -295,22 +294,21 @@ body {
 .med-card {
   background: var(--paper-card);
   border: 1px solid var(--rule);
-  display: flex;
-  flex-direction: column;
-  height: 103px;
+  display: grid;
+  grid-template-columns: 66px 1fr;
+  height: 84px;
 }
 
 .med-canvas {
   display: block;
-  width: 241px;
-  height: 40px;
+  width: 66px;
+  height: 82px;
 }
 
 .med-body {
-  padding: 4px 7px 4px;
+  padding: 4px 6px 4px;
   display: flex;
   flex-direction: column;
-  flex: 1;
   justify-content: space-between;
 }
 
@@ -318,7 +316,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: 8.5px;
+  font-size: 8px;
   font-weight: 700;
   color: var(--ink-muted);
   text-transform: uppercase;
@@ -327,29 +325,35 @@ body {
 .med-top-left {
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 3px;
 }
 
 .med-headline {
   font-family: var(--serif);
-  font-size: 12px;
+  font-size: 11.4px;
   font-weight: 700;
-  line-height: 1.1;
+  line-height: 1.09;
   color: var(--ink);
 }
 
 .med-copy {
-  font-size: 9.5px;
-  line-height: 1.22;
+  font-size: 9px;
+  line-height: 1.2;
   color: var(--ink-body);
 }
 
-/* Band 6: Bottom Split (Map + Also on Sunday) */
+.med-src {
+  font-size: 8px;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+/* Band 6: Bottom Split (Map + 22 Clean Digest Rows) */
 .bottom-split {
   display: grid;
   grid-template-columns: 344px 644px;
   gap: 8px;
-  height: 280px;
+  height: 300px;
 }
 
 .map-panel,
@@ -382,13 +386,13 @@ body {
 #where-canvas {
   display: block;
   width: 328px;
-  height: 236px;
+  height: 238px;
 }
 
 .map-foot {
   font-size: 8.4px;
   color: var(--ink-muted);
-  margin-top: 2px;
+  margin-top: 3px;
   display: flex;
   justify-content: space-between;
 }
@@ -407,7 +411,7 @@ body {
 }
 
 .also-item {
-  font-size: 9.2px;
+  font-size: 9.6px;
   line-height: 1.18;
   color: var(--ink-body);
   display: flex;
@@ -419,12 +423,12 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 15px;
+  min-width: 14px;
   height: 14px;
   border-radius: 50%;
   background: var(--navy);
   color: #FFFFFF;
-  font-size: 8.2px;
+  font-size: 8px;
   font-weight: 700;
   margin-top: 0.5px;
 }
@@ -440,8 +444,8 @@ body {
   border: 1.5px solid var(--crimson);
   background: #FFF9F8;
   padding: 4px 8px;
-  font-size: 9.1px;
-  line-height: 1.28;
+  font-size: 9px;
+  line-height: 1.26;
   color: var(--ink-body);
 }
 
